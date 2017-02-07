@@ -2,7 +2,7 @@
 
 Welcome to the BMS-ASC wiki!
 
-Here you'll find instructions on how to build this controller.
+Here you'll find instructions on how to build this controller.  
 
 The controller has four different basic parts that on the whole make up the controller. In order of preferred building order, these are:
 - The frame of the controller, which is made up from the top plate and the sides, as well as a bottom plate.
