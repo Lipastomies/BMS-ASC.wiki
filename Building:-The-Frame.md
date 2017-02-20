@@ -44,7 +44,9 @@ The method we're going to use consists of three parts:
 - First we drill a rough initial hole to the hole, leaving lots of clearance between the actual hole and our drilling
 - Then we punch out the inside of the hole
 - Finally, we file the hole to exact dimensions.
+
 First, after we have transferred our hole to the top plate blank, we can drill a rough initial hole. The initial hole should be quite a bit smaller than the actual hole, so that you have plenty of material to work with and that you don't accidentally mess up the work. See the picture below to get an idea of what we're doing here.
+
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/drill_file_part_1.png)
 
 _Drill holes near each other to make an initial hole that we're going to expand._
@@ -57,7 +59,7 @@ _Cut the walls between the boreholes to free the inner removable part._
 After this, it's time to push out the inner part of the hole. Then, using a file or a rasp, file down the edges of the hole to form the final hole. Finish the last mm or two with the file if using a rasp, to get a good surface. See the picture below for details.
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/drill_file_part_3.png)
 
-_Filing the holes_
+_File the holes nice and square._
 
 After that, you should have a quite good hole in your top plate. Do this for the round turntable throughhole and the button assembly and you're all set.
 
