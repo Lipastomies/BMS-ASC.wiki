@@ -45,7 +45,25 @@ The method we're going to use consists of three parts:
 - Then we punch out the inside of the hole
 - Finally, we file the hole to exact dimensions.
 First, after we have transferred our hole to the top plate blank, we can drill a rough initial hole. The initial hole should be quite a bit smaller than the actual hole, so that you have plenty of material to work with and that you don't accidentally mess up the work. See the picture below to get an idea of what we're doing here.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/drill_file_part_1.png)
 
+_Drill holes near each other to make an initial hole that we're going to expand._
+
+After that, cut the remaining walls between the small drilled holes using a knife or a chisel. See the picture below for more details.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/drill_file_part_2.png)
+
+_Cut the walls between the boreholes to free the inner removable part._
+
+After this, it's time to push out the inner part of the hole. Then, using a file or a rasp, file down the edges of the hole to form the final hole. Finish the last mm or two with the file if using a rasp, to get a good surface. See the picture below for details.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/drill_file_part_3.png)
+
+_Filing the holes_
+
+After that, you should have a quite good hole in your top plate. Do this for the round turntable throughhole and the button assembly and you're all set.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/finished_hole.png)
+
+_Finished hole._
 ### Top plate gluing
 
 ## Frame building and Assembly
@@ -58,7 +76,7 @@ The walls have the following dimensions:
 - 2X 560X80 mm walls for the front and back side
 - 1X 270X60 mm wall/divider to go inside the controller to prevent the long walls from caving in.
 
-Before you get around to gluing the sides, you should prepare the sides. Drill a hole in one of the shorter sides for the USB plug to go into, and make a wedge/hole in the inner support for your turntable wires to go through. These parts are illustrated here in the [frame design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/frame_pieces.svg). The USB plug hole has a diameter of 29mm, but anything bigger than 20mm is fine. The wedge in the inner support has to be big enough so that the turntable encoder cable can go in it.
+Before you get around to gluing the sides, you should prepare the sides. Drill a hole in one of the shorter sides for the USB plug to go into, and make a wedge/hole in the inner support for your turntable wires to go through. These parts are illustrated here in the [frame design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/frame_pieces.svg). The USB plug hole in the plans has a diameter of 29mm, but anything bigger than 20mm is fine. The wedge in the inner support has to be big enough so that the turntable encoder cable can go in it.
 
 ### Gluing the walls
 After you have prepared your frame sides, it is time to join them. For simplicity's sake, this guide uses butt joints, but you are of course free to use any other form of joint if you want.
