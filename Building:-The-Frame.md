@@ -22,14 +22,35 @@ For the best and easiest results, it's recommended to use a laser cutter for cut
 The top plate design is illustrated in the [top plate design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/controller_top_plate.svg). The top plate has two holes, one circular for the turntable assembly, and one shaped like a fat 'I' for the reversable button assembly. In addition to this, the top plate has holes for machine screws.
 
 ### Materials
-
+The top plate is made of 2X 6mm MDF top plates, glued together to form one 12mm thick top plate. This might be a bit overkill, and you could probably get away with a single 6, 9 or 10mm MDF if that's what you can easily source. However, you should note that the turntable assembly is quite dependent on the thickness of the top plate, and if you change this thickness you might need to do some adjusting to get everything working.
 ### Laser cutting
+If you have access to a laser cutter or can order the top plate readily cut without it being unreasonably expensive, I would recommend it. You should also cut/order your laser-cut acrylic parts (and the bottom plate, though it is simple enough to warrant making it with hand tools) at the same time for convenience. This is because a laser cutter has substantially better accuracy than your hands, which will help in achieving dimensions near the AC machine.
 
-### Building the top plate without a laser cutter
+To cut the top plate, simply import it to your laser cutter software and cut away. If you are ordering the parts elsewhere, make sure that the specifics for each file are clear before ordering. Remember to get 2 pieces of 6mm top plates if you're doing the top plate by the guide.
+### Shaping the top plate without a laser cutter
+Not having access to a laser cutter is not the end of the world. It makes the project a little more involved, but it is still reasonably easy to achieve good results. You'll need at least 
+- A drill. A drill press is best, but a regular cordless drill works if you have no alternative.
+- A rasp/file. A rasp makes the work go faster, but you'll need a file for finishing up the plate.
+- A saw. This is used to cut away the top plate from you sheet of MDF.
+
+If you can get your sheet of MDF pre-cut to size, I highly recommend it to save work and time. 
+
+### The workflow without the laser cutter
+To begin with, you'll need some way of transferring the top plate design to your top plate blank. For this I recommend either printing it out, or if you have no printer, drawing it on multiple joined sheets of graph paper, and cutting out the holes. Then you can transfer the design by e.g. gluing or drawing it on the top plate blank.
+
+After this is done, it is time for the actual shaping. The holes we're going to just drill with a drill, but the holes need a bit of extra attention. If you have a jigsaw or a jab saw, you can get the rough outline sawed with those, and finish up with the file. If you don't have any of these saws, you can use the following method to make the holes.
+### Holes by drilling and filing
+The method we're going to use consists of three parts: 
+- First we drill a rough initial hole to the hole, leaving lots of clearance between the actual hole and our drilling
+- Then we punch out the inside of the hole
+- Finally, we file the hole to exact dimensions.
+First, after we have transferred our hole to the top plate blank, we can drill a rough initial hole. The initial hole should be quite a bit smaller than the actual hole, so that you have plenty of material to work with and that you don't accidentally mess up the work. See the picture below to get an idea of what we're doing here.
+
+### Top plate gluing
 
 ## Frame building and Assembly
 
-The sides are quite simply 4 pieces of MDF (or your choice of material). The wall thickness varies with the material, but 16mm thick MDF is sturdy enough.
+The sides are quite simply 4 pieces of MDF (or your choice of material). The wall thickness varies with the material. For me, 16mm thick MDF is sturdy enough.
 
 ### The Four Walls + Divider
 The walls have the following dimensions:
@@ -43,7 +64,8 @@ Before you get around to gluing the sides, you should prepare the sides. Drill a
 After you have prepared your frame sides, it is time to join them. For simplicity's sake, this guide uses butt joints, but you are of course free to use any other form of joint if you want.
 
 One by one, spread glue on faces that are going to be joined and join them. Follow the instructions in the glue bottle. Clamp the work after all four sides are together, adjust the frame so that all sides are at a right angle to each other. Wedge the inner support in the middle of the frame so that it prevents the long sides from caving in, and recheck the angles between the sides. Adjust accordingly. The picture below shows how the work should look like.
-![The four sides have been joined and the inner support is wedged in the middle of the frame.](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_gluing_sides.jpg)
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_gluing_sides.jpg)
+_The four sides have been joined and the inner support is wedged in the middle of the frame._
 ### Gluing top plate & inner support to frame
 
 ### Gluing wooden blocks for threaded inserts
