@@ -23,12 +23,24 @@ The parts and materials are listed here.
 | Frame|M6 threaded inserts, >4 pcs, with hex drive|1 |~2 €|
 |Turntable Assembly|MDF turntable parts, > 250X250X10mm|1|15-20€/m^2|
 |Turntable Assembly|MDF turntable parts, > 250X250X6mm|2|10-15€/m^2|
-|Turntable Assembly|Optical rotary encoder, 300-600ppr|1|10€|
 |Turntable Assembly|Pololu M6 universal mounting hub, M3 holes |1|10 €|
+|Turntable Assembly|M6 dowel,>34mm|1|2 €|
+|Turntable Assembly|M6 Flexible coupling, 15X20mm (diameterXlength) |1|1 €|
+|Turntable Assembly|6mm 6X17X6mm bearing, e.g. 606zz, 606RS|1|<1 €|
 |Turntable &Button Assembly|M3 machine screws, short (<20mm), 20 pcs |1|2 €|
 |Turntable &Button Assembly|M4 machine screws, ~30-40mm, 50 pcs |1|2-5 €|
 |Turntable &Button Assembly|M6 machine screws, ~30-40mm, >4 pcs |1|2 €|
 |Turntable &Button Assembly|M4 washers,50 pcs |1|2 €|
 |Turntable &Button Assembly|M6 washers,>4 pcs |1|2 €|
+|Electronics&Buttons|Optical rotary encoder, 300-600ppr|1|10€|
+|Electronics&Buttons|Beatmania IIDX buttons, 7X play buttons + 2X start/select*|1|20-30€|
+|Electronics&Buttons|Arduino Leonardo with a micro usb cable, chinese knockoffs OK|1|4€|
+|Electronics&Buttons|USB type A female to female adapter/converter|1|0.5€|
+|Electronics&Buttons|Wire 4+ colors, 20-16 AWG, 5 m |1|5€|
+|Electronics&Buttons|4.8mm spade connector, female, 50pcs|1|1€|
+|Electronics&Buttons|6.3mm spade connector, female, 50pcs|1|1€|
+|Electronics&Buttons|Jumper wires, "breadboard jumpers", lots|1|1€|
+
+
 
 ## Total Price
