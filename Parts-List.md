@@ -40,7 +40,7 @@ The parts and materials are listed here.
 |Electronics&Buttons|4.8mm spade connector, female, 50pcs|1|1€|
 |Electronics&Buttons|6.3mm spade connector, female, 50pcs|1|1€|
 |Electronics&Buttons|Jumper wires, "breadboard jumpers", lots|1|1€|
-
+* When buying buttons for your controller, make sure that the buttons are sinkable, as shown in the diagram below. Do not get buttons that are high and have slanted sides, they won't fit.
 
 
 ## Total Price
