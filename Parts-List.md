@@ -13,11 +13,22 @@ The parts and materials are listed here.
 
 |Category    |Name      |Amount      | Price|
 |:----|:----|----:|----:|
-| Frame|Mdf sides, long, 80X560X16mm |2| ~15-20 €/m^2|
-| Frame|Mdf sides, short, 80X270X16mm |2| ~15-20 €/m^2|
-| Frame|Mdf top plate blank, >= 528X270X6mm | 2|~10-15 €/m^2|
-| Frame|Mdf bottom plate blank, >= 528X270X6mm |1| ~10-15 €/m^2|
+| Frame|MDF sides, long, 80X560X16mm |2| ~15-20 €/m^2|
+| Frame|MDF sides, short, 80X270X16mm |2| ~15-20 €/m^2|
+| Frame|MDF top plate blank, >= 528X270X6mm | 2|~10-15 €/m^2|
+| Frame|MDF bottom plate blank, >= 528X270X6mm |1| ~10-15 €/m^2|
 | Frame|Wooden blocks for threaded inserts, 33X33X62mm |8 |~4 € total|
 | Frame|Wood glue|1 |~5 €|
+| Frame|M4 threaded inserts, 10 pcs, with hex drive|1 |~1 €|
+| Frame|M6 threaded inserts, >4 pcs, with hex drive|1 |~2 €|
+|Turntable Assembly|MDF turntable parts, > 250X250X10mm|1|15-20€/m^2|
+|Turntable Assembly|MDF turntable parts, > 250X250X6mm|2|10-15€/m^2|
+|Turntable Assembly|Optical rotary encoder, 300-600ppr|1|10€|
+|Turntable Assembly|Pololu M6 universal mounting hub, M3 holes |1|10 €|
+|Turntable &Button Assembly|M3 machine screws, short (<20mm), 20 pcs |1|2 €|
+|Turntable &Button Assembly|M4 machine screws, ~30-40mm, 50 pcs |1|2-5 €|
+|Turntable &Button Assembly|M6 machine screws, ~30-40mm, >4 pcs |1|2 €|
+|Turntable &Button Assembly|M4 washers,50 pcs |1|2 €|
+|Turntable &Button Assembly|M6 washers,>4 pcs |1|2 €|
 
 ## Total Price
