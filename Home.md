@@ -22,5 +22,5 @@ The controller has four different basic parts that on the whole make up the cont
 **Data Port**: USB-A female plug  
 **Power Port**: USB-A female plug  
 **Cable used for controller**: Any USB-A male-to-male cable  
-**Platform Compatibility**: PC
+**Platform Compatibility**: PC  
 **Turntable output**: Mouse & key presses
