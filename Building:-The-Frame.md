@@ -68,6 +68,8 @@ After that, you should have a quite good hole in your top plate. Do this for the
 _Finished hole._
 ### Top plate gluing
 
+If you did everything that was mentioned before, you should now have two identical top plates that need to be glued together. Simply follow the instructions given for your glue and glue the two parts so that they form one, twice as thick top plate. Align the top plates by putting screws in the screwholes. Remember to clamp your work tight and from multiple places so that the top plate glues properly from everywhere.
+
 ## Frame building and Assembly
 
 The sides are quite simply 4 pieces of MDF (or your choice of material). The wall thickness varies with the material. For me, 16mm thick MDF is sturdy enough.
@@ -88,9 +90,31 @@ One by one, spread glue on faces that are going to be joined and join them. Foll
 _The four sides have been joined and the inner support is wedged in the middle of the frame._
 ### Gluing top plate & inner support to frame
 
+Now that you have your top plate and frame ready, you can attach them together. First, make sure that the top plate fits in your frame by inserting it in your frame. The top plate should fit snugly in place, so that it keeps itself on its place by friction alone. Carefully file the top plate to dimension if it does not fit. See the picture below.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_fitting_top_plate.jpg)
+_Testing the top plate fit before gluing. There should be no big gaps on any of the sides._
+
+After this, you should also test that your middle support fits properly in the frame. You can also check that both the top plate and the middle support allow a bottom plate to be fitted flush on the backside. You can use a scrap piece of MDF the same thickness as your bottom plate in case you haven't finished it yet.
+
+After you have tested the fit, it is time to glue the top plate to the frame. Spread glue both to the top plate edges as well as the frame and push the top plate to its place. clamp the work properly and check that the top plate is flush with the frame. Adjust accordingly. In case these are any gaps between the frame and top plate, you can use a mixture of wood shavings and glue to fill these up.
+
+When you have placed the top plate in its place, you can either glue the middle support at the same time as the top plate or glue it after your top plate has finished gluing. Remember to clamp the middle support as well. See the below picture for more information.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_gluing_top_plate_middle_brace.jpg)
+_Gluing the top plate. Make sure that the work is properly clamped and that the top plate does not move during the clamping. Make sure that the middle support aligns properly in relation to the screw holes._
+
 ### Gluing wooden blocks for threaded inserts
 
+After we have fitted and glued the top plate and middle support, it is time for us to add the wooden blocks that we're sinking our threaded inserts to. The threaded inserts make it possible for us to disassemble our controller without damaging the wood.
+
+First, we need to make the wooden blocks. For this controller, I opted for 33X33X60mm wooden blocks. This way, we can fit both the 12mm top plate, the 60mm high wooden block and up to 8mm thick bottom plate in our 80mm thick frame. Since there are 8 corner holes for the screws that hold our turntable and button assemblies in place, we need 8 of these blocks.
+
+After you have made these blocks, simply glue them to the correct positions as seen in the picture below. In case you're wondering why we don't yet have holes in them, we'll make the holes for the threaded inserts after we've glued the blocks in the frame. That way the holes align.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_gluing_insert_blocks.jpg)
+_Gluing the wooden blocks. The middle blocks have not yet been glued. make sure that the blocks don't wander upwards towards the bottom of the controller when you clamp them._
+
 ##Bottom plate
+
+##Inserting threaded inserts
 
 ##Surface Treatment
 
