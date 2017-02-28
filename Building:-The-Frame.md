@@ -13,7 +13,27 @@ The construction of the frame is rather simple: First, make the top plate. Then,
 
 ## Necessary Tools
 
-For the best and easiest results, it's recommended to use a laser cutter for cutting the top and bottom plates. However, if this is not possible, the top and bottom plates can be made by using only conventional hand tools. A drill press/cordless drill, file, saw, and clamps are necessary hand tools. The sides for the frame can be either bought sawed to-size, or sawed and drilled by using these same tools.
+For the best and easiest results, it's recommended to use a laser cutter for cutting the top and bottom plates. However, if this is not possible, the top and bottom plates can be made by using only conventional hand tools. The sides for the frame can be either bought sawed to-size, or sawed and drilled by using these same tools.
+Necessary hand tools are:
+- A drill press/cordless drill
+- A file
+- A saw 
+- Clamps
+
+
+## Necessary materials
+
+This is a quick overview on the materials needed for the frame. The materials are described in more detail in the following subsections for each part. The materials that are needed for the frame are:
+
+#### Top plate
+- 6mm ,9mm ,10mm , 12mm or thicker MDF sheet for the top plate. Depending on the thickness, you might need two times the amount needed for a top plate.
+
+#### Frame
+- 16mm MDF sheet for the sides. The sides can be thicker or thinner based on the materials available to you. 
+- 33X33mm wooden square edge planed timber. This does not have to be exactly 33mm, as long as it fits in the corners of the frame and in the corners near the middle support.
+
+#### Bottom plate
+- 6mm MDF sheet.
 
 # Build instructions for the frame parts
 
