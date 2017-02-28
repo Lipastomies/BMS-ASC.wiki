@@ -9,7 +9,13 @@ The plans for BMS-ASC make for a controller with the following properties:
 - Turntable has a diameter of 200mm, which is NOT arcade accurate but should not matter much.
 
 # Building the frame: Quick rundown of steps
-The construction of the frame is rather simple: First, make the top plate. Then, glue the sides together to form a frame for the top plate to be sunken into. Then, glue the top plate and the frame middle supporting bracket to the sides. Then, glue additional blocks for threaded inserts to the frame. Then, make a bottom plate, insert inserts, and finally surface treat and paint everything.
+The construction of the frame is rather simple:
+- First, make the top plate. 
+- Glue the sides together to form a frame for the top plate to be sunken into. 
+- Then, glue the top plate and the frame middle supporting bracket to the sides.
+- Glue additional blocks for threaded inserts to the frame. 
+- Make a bottom plate, insert threaded inserts .
+- Surface treat and paint everything.
 
 ## Necessary Tools
 
