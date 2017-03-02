@@ -95,6 +95,10 @@ After that, you should have a quite good hole in your top plate. Do this for the
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/drill_file_method/finished_hole.png)
 
 _Finished hole._
+
+This technique can be used to create rather clean holes:
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/controller_imgs/sdvx%20top%20plate.jpg)
+_All the rectangular holes in this top plate were made by drilling and filing._
 ### Top plate gluing
 
 If you did everything that was mentioned before, you should now have two identical top plates that need to be glued together. Simply follow the instructions given for your glue and glue the two parts so that they form one, twice as thick top plate. Align the top plates by putting screws in the screwholes. Remember to clamp your work tight and from multiple places so that the top plate glues properly from everywhere.
