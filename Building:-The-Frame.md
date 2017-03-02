@@ -155,6 +155,19 @@ If for some reason the bottom plate does not fit in the frame or it is a tight f
 
 ##Inserting threaded inserts
 
+After the frame with the top plate and the bottom plate are done, you're pretty much done. All that needs to be done is to drill holes for the threaded inserts and to screw them on. For this part, I strongly recommend you try inserting a threaded insert first on a scrap piece of wood, and after that you do the work on the actual controller.
+
+Please note that threaded inserts and machine screws are not the only way to mount the bottom plate: Some commercial controllers use magnets for holding either the bottom plate, the button assembly, or both. However, this guide does not concern making these sorts of modifications, and you'll have to design these parts of the controller yourself if you want to use something other than screws.
+
+The holes you make for your threaded inserts depend on the type of your threaded inserts. If they're tapered straight with no taper, I recommend drilling a hole with a slightly smaller diameter than the threaded insert. However, if they're tapered, like most cheap threaded inserts are, I recommend drilling a hole with two diameters; The larger diameter on the upper part of the hole, to accommodate for the taper, and the smaller diameter on the lower part of the hole. Test different hole diameters and different drilling methods on a scrap piece of wood first to find one that leaves the wood as intact as possible.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_different_inserted_screws.jpg)
+_Testing threaded inserts is important. In this guide, it's assumed you use M6 screws (left) for the bottom plate and M4 screws (right) for the button and turntable assembly._
+
+After you are familiar with the threaded insert installation, it's time to install the threaded inserts. Drill the holes for the bottom plate inserts so that the screws fit through the holes in the bottom plate. Also remember to make some room for the screw to fit under the threaded insert if you have long screws. Then just screw the threaded inserts to their place by using an allen wrench.
+
+For the top plate, do the same, but this time with M4 threaded inserts. Here, you should make sure that you drill far enough to get the inserts to bite into wood, as I wouldn't trust MDF for keeping them in place.
+
 ##Surface Treatment
 
 ###Priming
