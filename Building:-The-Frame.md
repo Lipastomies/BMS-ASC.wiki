@@ -142,6 +142,12 @@ After you have made these blocks, simply glue them to the correct positions as s
 _Gluing the wooden blocks. The middle blocks have not yet been glued. make sure that the blocks don't wander upwards towards the bottom of the controller when you clamp them._
 
 ##Bottom plate
+The bottom plate is simply a piece of MDF that covers the back side of the frame. Therefore, it needs to be smaller than the 528X270mm area we have on the backside. In my [design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/bottom_plate.svg), the bottom plate is 524X266mm big, giving it a 2mm clearance to the frame, but you might want to have a bigger clearance depending in your choice of surface treatment. The bottom plate has holes for the screws that hold it in place. These screws screw to the threaded inserts inserted to the wooden blocks, so that removing the bottom plate is possible without damaging the frame. If you are not using a laser cutter for the bottom plate, you can drill the holes to the bottom plate at the same time you are drilling the holes for the threaded inserts. That way the bottom plate fits in the frame perfectly.
+
+After you have finished making the bottom plate, it should fit in the frame and look like this:
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_fitting__bottom_plate.jpg)
+_The bottom plate should fit in the frame with room to spare, so that it fits after surface treatment and painting._
+If for some reason the bottom plate does not fit in the frame or it is a tight fit, then this is the time when you should file down the bottom plate in the places where the fit is tight.
 
 ##Inserting threaded inserts
 
