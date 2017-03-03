@@ -21,6 +21,8 @@ The parts and materials are listed here.
 | Frame|Wood glue|1 |~5 €|
 | Frame|M4 threaded inserts, 10 pcs, with hex drive|1 |~1 €|
 | Frame|M6 threaded inserts, >4 pcs, with hex drive|1 |~2 €|
+| Surface Treatment|Paint of your choice, enough for 5-10 sq.meters|1 |15+ €|
+| Surface Treatment|Painting tools|1 |15+ €|
 |Turntable Assembly|MDF turntable parts, > 250X250X10mm|1|15-20€/m^2|
 |Turntable Assembly|MDF turntable parts, > 250X250X6mm|2|10-15€/m^2|
 |Turntable Assembly|Pololu M6 universal mounting hub, M3 holes |1|10 €|
