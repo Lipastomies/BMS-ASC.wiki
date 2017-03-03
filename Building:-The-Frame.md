@@ -202,7 +202,7 @@ Before painting your surfaces, it's best to do a test on a scrap piece of MDF th
 _A paint roller gives an uniform finish, though it isn't as smooth as airbrushing._
 
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_painted.jpg)
-_A brush is pretty much mandatory for the turntable. it can be used on small parts with varying success, but I don't recommend it for large surfaces, as brushing is a skill whereas using a paint roller isn't._
+_A brush is pretty much mandatory for the turntable. it can be used on small parts with varying success, but I don't recommend it for large flat surfaces, as you'll see when looking at the inside of this piece._
 
 After testing your paint, it's time to paint the surfaces. Paint the surfaces as instructed by the paint manufacturer, or at least with two coats. For easier drying of the paint, you might want to put long M6 screws in the bottom plate threads so that it's lifted off of your painting area. 
 
