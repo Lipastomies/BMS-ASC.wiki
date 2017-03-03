@@ -170,6 +170,37 @@ For the top plate, do the same, but this time with M4 threaded inserts. Here, yo
 
 ##Surface Treatment
 
+After you have finished building the controller frame, you still have to surface treat it and paint it before it is finished. The surface treating serves two functions here: First, it  will create a surface that won't absorb water as notoriously as plain MDF. This step is pretty much obligatory, if you want your controller to survive more than a few months. Second, the surface treatment fills small gaps in your controller's surface, resulting in a more smooth finish. 
+
+Note that the steps taken here are basically the same as when you're treating your turntable's MDF part(s). Therefore, it might be beneficial to first finish the turntable assembly before you surface treat your controller. 
+
+Before you surface treat your controller, it's time to sand all the sides smooth so that there top plate is completely level with the frame, and so that there are no gaps or holes in your surfaces. Use 120 or 240 grit paper, depending on the size of defects on your surfaces, and either sand with a sanding machine or sand by hand. If sanding by hand, use a block of wood to make your sanding surface smooth.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_sanded.jpg)
+_Sanding goes swiftly with a sanding machine, but ins't too bothersome by hand either._
+
+ After you have sanded all the sides, there should be no defects that you can see or feel. This is the point where you still have the possibility of removing surface defects; Later surface treatment won't hide them. If you have particularly big holes or defects, you can use wood filler to fill those in and sand the surface smooth.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_sanded_2.jpg)
+_The sanded surface should have no defects._
+
 ###Priming
 
+After preparing your surface, it's time to prime it. Priming can be done with specially designed MDF primer coats or paints, but those can cost a lot of money. If you're using these, follow the manufacturers directions. Regular wood glue (PVA glue) diluted with water can be used to achieve the same kind of smooth, hard finish. Just dilute the glue in a separate container so that it becomes runny enough, and brush it on your surfaces. A mixture of about 60/40 wood glue/water works just fine for the surfaces. For The exposed end grain, you might want to just rub undiluted wood glue to the grain. After the surface has dried, you can sand it with 300 grit sandpaper. The resulting surface should be hard and smooth, quite different to the porous MDF surface you've been working on. Prepare all MDF surfaces like this. It's important even on the inside of the frame, as otherwise the MDF will just absorb moisture from there.
+
 ###Painting
+
+After priming our surface, it's time to paint it to achieve  the final surface. Here there are many different options to use. The two variables here are basically the paint type and the method of paint application. In my experience, the method of application has a higher effect on the paint job than the paint type. Spray paints and airbrushing give the best results, but it can be difficult to find the equipment or the space to use these, as they usually need well ventilated spaces. These methods also use more paint than other methods, making them a bit more expensive. The other methods are applying the paint by either brushing or by using a paint roller. I wouldn't recommend brushing for anything else than places where it's absolutely the only available choice, like for awkward-shaped pieces, like parts of the turntable. Paint rollers give a good finish if a sufficiently fine roller is used, but these generally fall behind airbrushing and spray painting in surface quality.
+
+As for the type of paint used, solvent-based paints such as alkyd paints usually perform better than water-soluble paints, as they dry slower, and can be self-smoothing. However, they require a ventilated space with clean air for their use. Water-soluble paints are good because they don't need much in the way of equipment; A simple paint roller and a brush will do everything needed. However, they're the most difficult to achieve a decent surface with, and dry very quickly when applied, which can make painting difficult.
+
+In this guide, I'll walk you through with using a paint roller and a water-soluble furniture paint, though this also applies for solvent-based paints, too. However, if you have the means for spray painting or airbrushing, you should definitely go for it. Good resources for airbrushing and spray painting are speaker fabrication forums and automotive modification and repairing forums. You might also want to check [this blog](http://the.bonkler.com/2014/08/sound-voltex-controller-buildlog-part-2-fabrication/) about controller building that walks through the surface treatment with great care.
+
+Before painting your surfaces, it's best to do a test on a scrap piece of MDF that you've primed just as you've primed your controller. This way you'll see how the surface looks. You can also practice a bit and play around with diluting the paint a bit, to see how it affects the surface.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_paint_test.jpg)
+_A paint roller gives an uniform finish, though it isn't as smooth as airbrushing._
+
+After testing your paint, it's time to paint the surfaces. Paint the surfaces as instructed by the paint manufacturer, or at least with two coats. For easier drying of the paint, you might want to put long M6 screws in the bottom plate threads so that it's lifted off of your painting area. 
+
+After painting your controller, wait until the paint is hardened. This can take anywhere from a day to a few weeks, depending on the type of paint. After that's done, your frame is ready. You can congratulate yourself and move on to the next parts of this project, building the button assembly and the electronics, as well as the turntable assembly if you hadn't already done it.
