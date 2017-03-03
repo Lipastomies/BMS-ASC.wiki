@@ -2,7 +2,11 @@
 This page lists the parts and materials needed to build/one of these controllers.
 
 ## Where to buy
-For electronics, buttons, threaded inserts, LEDs, wires, connectors, etc. I suggest either 1)local hardware stores or 2) internet marketplaces such as ebay, aliexpress, taobao etc. The buttons you'll most likely have to buy from China or Japan, depending on if you want Sanwa buttons or if chinese knockoffs are okay.
+For electronics, buttons, threaded inserts, LEDs, wires, connectors, etc. I suggest either 
+- local hardware stores or 
+-  internet marketplaces such as ebay, aliexpress, taobao etc. 
+
+The buttons you'll most likely have to buy from China or Japan, depending on if you want Sanwa buttons or if chinese knockoffs are okay.
 
 If you're using acrylic, I recommend looking into finding a local supplier that can get you pre-cut pieces. That way you don't have to deal with the hassle of separating the different pieces from a big sheet of acrylic or cutting the acrylic since it doesn't fit a laser cutter etc.  
 
