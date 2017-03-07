@@ -33,4 +33,4 @@ Button Assembly: Very WIP
 
 Turntable Assembly: Not Started
 
-Electornics: Not started
+Electronics: Not started
