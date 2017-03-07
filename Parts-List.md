@@ -23,8 +23,8 @@ The parts and materials are listed here.
 | Frame|MDF bottom plate blank, >= 528X270X6mm |1| ~10-15 €/m^2|
 | Frame|Wooden blocks for threaded inserts, 33X33X62mm |8 |~4 € total|
 | Frame|Wood glue|1 |~5 €|
-| Frame|M4 threaded inserts, 10 pcs, with hex drive|1 |~1 €|
-| Frame|M6 threaded inserts, >4 pcs, with hex drive|1 |~2 €|
+| Frame|M4 threaded inserts, 10 pcs, with hex socket|1 |~1 €|
+| Frame|M6 threaded inserts, >4 pcs, with hex socket|1 |~2 €|
 | Surface Treatment|Paint of your choice, enough for 5-10 sq.meters|1 |15+ €|
 | Surface Treatment|Painting tools|1 |15+ €|
 |Turntable Assembly|MDF turntable parts, > 250X250X10mm|1|15-20€/m^2|
