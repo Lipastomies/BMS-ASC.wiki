@@ -28,6 +28,9 @@ The controller has four different basic parts that on the whole make up the cont
 # State of the instructions
 
 Frame: Almost done
+
 Button Assembly: Very WIP
+
 Turntable Assembly: Not Started
+
 Electornics: Not started
