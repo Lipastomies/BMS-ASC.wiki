@@ -46,7 +46,7 @@ The parts and materials are listed here.
 |Electronics&Buttons|4.8mm spade connector, female, 50pcs|1|1€|
 |Electronics&Buttons|6.3mm spade connector, female, 50pcs|1|1€|
 |Electronics&Buttons|Jumper wires, "breadboard jumpers", lots|1|1€|
-* When buying buttons for your controller, make sure that the buttons are sinkable, as shown in the diagram below. Do not get buttons that are high and have slanted sides, they won't fit.
+*When buying buttons for your controller, make sure that the buttons are sinkable, as shown in the diagram below. Do not get buttons that are high and have slanted sides, they won't fit.
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/reference%20diagrams/beatmania_style_button.jpg "Note how the button has a removable outer section that is supposed to come to the other side of the mounting plate.")
 
 _Get these buttons or Sanwas. Don't get different ones, they'll just make you sad._
