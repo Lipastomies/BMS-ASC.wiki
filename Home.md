@@ -24,3 +24,10 @@ The controller has four different basic parts that on the whole make up the cont
 **Cable used for controller**: Any USB-A male-to-male cable  
 **Platform Compatibility**: PC  
 **Turntable output**: Mouse & key presses
+
+# State of the instructions
+
+Frame: Almost done
+Button Assembly: Very WIP
+Turntable Assembly: Not Started
+Electornics: Not started
