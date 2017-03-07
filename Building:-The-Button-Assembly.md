@@ -1,8 +1,8 @@
-### Button Assembly
+# Button Assembly
 
 The button assembly holds our buttons and makes it possible to switch between 1P and 2P sides.
 
-### The build: A quick rundown
+## The build: A quick rundown
 The button assembly basically consists of two parts: The actual faceplate and a supporting plate, with a graphic sandwiched between these. The buttons themselves can just be dropped to the holes in these plates, and the plates can then be screwed to the controller frame.
 
 The steps to build the button assembly are as follows:
@@ -16,3 +16,14 @@ OR you can make the button assembly from MDF or other, easier materials. You cou
 - Mark holes on button assembly 
 - (Very carefully) Make holes in the acrylic sheets
 - Done
+
+
+## Necessary tools
+
+## Necessary materials
+
+# Building the button assembly
+
+## Parts
+
+## Assembly
