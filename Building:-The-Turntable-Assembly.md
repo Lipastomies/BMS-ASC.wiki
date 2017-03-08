@@ -11,7 +11,21 @@ For this controller, I opted for a regular rotary encoder instead of the more co
 
 ### Explaining the design
 
-#### Diagram
+The turntable is the most involved piece in this controller, and that's why you should really understand how it's designed before you begin building it. Let's look at this diagram:
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/diagrams/turntable/side_diagram.png)     
+_A side view of the turntable mechanism._
+
+The turntable consists of 
+- A turntable disc that the player rotates
+- A shaft that connects to this disc by a mounting hub
+- An encoder that detects the turning and sends signals to the arduino board. Connected to the shaft with a flexible coupler
+- Supporting bearing that takes the brunt of the lateral forces that are directed to the turntable
+- The turntable "stand", a slanted piece of MDF that gives the turntable its shape and raises it to arcade height
+- Acrylic pieces, machine screws and nuts for fastening everything together.
+
+The reason I chose to make the turntable like this is that it's quite easy to build, and the bearing should protect the encoder from forces. Another, easier way would be to just connect the mounting hub directly to the encoder. This is also possible, and might be preferable for those that want to cut on the manufacturing time and costs without much impact in the controller function.
+
+### The design piece by piece
 
 ## Building the Turntable Assembly
 
