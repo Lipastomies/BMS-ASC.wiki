@@ -7,7 +7,7 @@ For this controller, I opted for a regular rotary encoder instead of the more co
 
 - The rotary encoder provides us with a shaft that can be built upon, so I don't need to design one with bearings etc. myself. This is the most important reason.
 - The rotary encoder provides us with more than enough accuracy for the turntable. In fact, I'm fairly sure we can have up to 2-4X the accuracy of a DJ DAO.
-- We don't have to worry about aligning light sensors, or anything.
+- We don't have to worry about aligning light sensors or anything.
 
 ### Explaining the design
 
