@@ -31,6 +31,6 @@ Frame: Almost done
 
 Button Assembly: Very WIP
 
-Turntable Assembly: Not Started
+Turntable Assembly: Very WIP
 
 Electronics: Not started
