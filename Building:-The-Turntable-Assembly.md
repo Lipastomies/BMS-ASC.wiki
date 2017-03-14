@@ -25,10 +25,26 @@ The turntable consists of
 
 The reason I chose to make the turntable like this is that it's quite easy to build, and the bearing should protect the encoder from forces. Another, easier way would be to just connect the mounting hub directly to the encoder. This is also possible, and might be preferable for those that want to cut on the manufacturing time and costs without much impact in the controller function.
 
-### The design piece by piece
+## The design piece by piece
+### Encoder
+The encoder is the part that actually registers the rotation of the turntable disc and sends it to the Arduino. We mount the encoder by using M3 screws that fit in holes in the encoder. It's important to get the encoder and the turntable disc straight so that the disc can turn freely. The mounting plate itself is a simple piece of 5mm acrylic (or your choice of material), that has holes for the M4 screws that go through the whole turntable construction as well as the M3 screwholes that keep the encoder in place. It also has a 20mm hole in the middle, since the encoder has a lip that goes in that. Make sure that your encoder fits the plate design illustrated here (fastening holes on a 30mm diameter circle, 20mm diameter lip). 
 
-## Building the Turntable Assembly
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_encoder_fastener.png) 
 
-### Needed tools
+_The encoder fastener plate. The holes in the center are for the encoder._
 
-### Needed materials
+### Dowel, bearing & mounting hub
+The dowel is connected to the encoder's shaft with a flexible coupler. This gives us a little leeway in the movement of the shaft, which is good since then the disc can move sligthly without it affecting the encoder or putting strain on it.
+### Bearing housing
+The bearing is held in place with acrylic plates that can be seen surrounding the bearing in the side view diagram, as well as the acrylic ring. These plates are made of 3mm acrylic sheet. They have holes for the bearing as well as holes for M4 screws to hold the plates in place.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/bearing%20fastening.png)
+
+_The different bearing fastener plates._
+
+### Turntable housing
+### Acrylic plate & acrylic ring
+### Building the Turntable Assembly
+
+## Needed tools
+
+## Needed materials
