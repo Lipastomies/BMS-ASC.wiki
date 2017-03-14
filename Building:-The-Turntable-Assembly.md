@@ -39,7 +39,7 @@ The dowel is connected to the encoder's shaft with a flexible coupler. This give
 The bearing is held in place with acrylic plates that can be seen surrounding the bearing in the side view diagram, as well as the acrylic ring. These plates are made of 3mm acrylic sheet. They have holes for the bearing as well as holes for M4 screws to hold the plates in place.
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/bearing%20fastening.png)
 
-_The different bearing fastener plates._
+_The different bearing fastener plates. Note that the left plate has a smaller diameter hole that makes it act like a stopper for the bearing._
 
 ### Turntable housing
 ### Acrylic plate & acrylic ring
