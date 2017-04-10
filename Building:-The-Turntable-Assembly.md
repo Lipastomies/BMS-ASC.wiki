@@ -9,6 +9,12 @@ For this controller, I opted for a regular rotary encoder instead of the more co
 - The rotary encoder provides us with more than enough accuracy for the turntable. In fact, I'm fairly sure we can have up to 2-4X the accuracy of a DJ DAO.
 - We don't have to worry about aligning light sensors or anything.
 
+However, there are a few problems with this design:
+
+- It's rather tedious to get the turntable to not be too hard to turn or too light to turn. Since the height adjustments are made through raising the turntable axial hub (seen in the diagram), you have to take the turntable disc away every time you adjust it. A fix for this could be to make the felt part that touches the turntable disc smaller, resulting in a smaller overall friction, making it easier to have the turntable not bee too stiff. However, this would need the turntable touch something else than felt on the parts where it's not touching felt, e.g. bearings, which would make the design even more complex.
+A fix for this could be to add some sort of spacer between the turntable axial hub and the turntable disc, and first making a rough fit with the axial hub and then fine-tuning with the spacers.
+- To change the background image below the turntable, you'll have to disassemble it completely. A change in the design, where the assembly was only attached to the frame with the 4 outer screws would alleviate this, but then it isn't as rigid.
+
 ### Explaining the design
 
 The turntable is the most involved piece in this controller, and that's why you should really understand how it's designed before you begin building it. Let's look at this diagram:
@@ -20,8 +26,9 @@ The turntable consists of
 - A shaft that connects to this disc by a mounting hub
 - An encoder that detects the turning and sends signals to the arduino board. Connected to the shaft with a flexible coupler
 - Supporting bearing that takes the brunt of the lateral forces that are directed to the turntable
-- The turntable "stand", a slanted piece of MDF that gives the turntable its shape and raises it to arcade height
+- The turntable housing, a slanted piece of MDF that gives the turntable its shape and raises it to arcade height
 - Acrylic pieces, machine screws and nuts for fastening everything together.
+- The frame that supports it all, made beforehand.
 
 The reason I chose to make the turntable like this is that it's quite easy to build, and the bearing should protect the encoder from forces. Another, easier way would be to just connect the mounting hub directly to the encoder. This is also possible, and might be preferable for those that want to cut on the manufacturing time and costs without much impact in the controller function.
 
@@ -46,6 +53,20 @@ _The different bearing fastener plates. Note that the left plate has a smaller d
 
 ### Acrylic plate & acrylic ring
 
+The acrylic plate is very much the same as the one you can see in the controller's arcade counterpart: A piece of clear acrylic that holds the turntable assembly. It's made from 5mm acrylic.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/top_plate_turntable.png)
+
+_The turntable acrylic plate. Note the 4 screwholes that align with the inner screwholes in the turntable frame. We'll be using these to hold the turntable assembly in place, as well as the outer 4 screwholes._
+
+The acrylic ring is a disc of 5mm acrylic that's between the acrylic plate and the turntable housing. In an ideal world, it would have a slanted outer edge and it would be lighted, but for this controller I didn't bother to do this.
+
+The acrylic ring also acts as the mounting point for the bearing and its supports, which is why it has 4 additional screwholes when compared to the acrylic plate.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_acrylic_light_diffuser.png)
+
+_The acrylic ring. Note how it has 4 machine screwholes in it to keep the bearing supports in place._
+
 ### Turntable housing
 The turntable housing is the part that houses the spinning turtable disc, and it's important that you get the housing right. In these plans, the housing is made from 3 layers of MDF: A rim of 10mm MDF that we'll route a rounded outer wedge to for aesthetics and so that our scratch hand does not hurt from us accidentally hitting it, a 6mm MDF bottom plate that's the same circumference as the 10mm rim but that is directly under it, and a 6mm inner piece that fits inside the 10mm rim so that our turntable disc isn't too low.
 
@@ -59,19 +80,19 @@ _The bottom disc for the turntable housing. Same color coding as for the outer r
 
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_mdf_inner_filler.png)
 
-_The 6mm piece that goes inside the 10mm rim. Note that the holes for the screws are big enough to have the machine screws sinked in them, as seen in the side diagram of the turntable assembly. Also note that the 50mm center hole is also present here. _
+_The 6mm piece that goes inside the 10mm rim. Note that the holes for the screws are big enough to have the machine screws sinked in them, as seen in the side diagram of the turntable assembly. Also note that the 50mm center hole is also present here._
 
 And here's a picture that perhaps explains the design a bit better. It has all of the pieces glued together.
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_inner_filler_piece.jpg)
 _The complete housing before surface treatment._
 
-### Building the Turntable Assembly
+## Building the Turntable Assembly
 
-## Needed tools
+### Needed tools
 
-## Needed materials
+### Needed materials
 
-## Turntable Housing
+### Turntable Housing
 First, cut the different pieces needed (10mm rim, 6mm thick bottom plate, 6mm thick inner plate) according to the 
 After you've cut the different parts (10mm thick rim, 6mm thick bottom plate, 6mm thick inner plate) it's time to join them together. When joining the rim and the bottom plate, you'll have to extra careful to get the rim exactly centered on the bottom plate. Otherwise you'll have problems with the turntable disc spinning, and you might have to make the disc a smaller diameter than what you planned, OR you might have to file away some material from the rim, which is quite difficult. After the glue has dried, you should sand the piece to get rid of the inevitable slight misalignments between the rim and the bottom to make it seem like one continuous piece of wood.
 
