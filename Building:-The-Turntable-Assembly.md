@@ -26,6 +26,9 @@ The turntable consists of
 The reason I chose to make the turntable like this is that it's quite easy to build, and the bearing should protect the encoder from forces. Another, easier way would be to just connect the mounting hub directly to the encoder. This is also possible, and might be preferable for those that want to cut on the manufacturing time and costs without much impact in the controller function.
 
 ## The design piece by piece
+
+The pictures that you'll see here are FOR ILLUSTRATION ONLY; Use the vector drawings in .svg form found in the project plans when you'll laser cut/print references.
+
 ### Encoder
 The encoder is the part that actually registers the rotation of the turntable disc and sends it to the Arduino. We mount the encoder by using M3 screws that fit in holes in the encoder. It's important to get the encoder and the turntable disc straight so that the disc can turn freely. The mounting plate itself is a simple piece of 5mm acrylic (or your choice of material), that has holes for the M4 screws that go through the whole turntable construction as well as the M3 screwholes that keep the encoder in place. It also has a 20mm hole in the middle, since the encoder has a lip that goes in that. Make sure that your encoder fits the plate design illustrated here (fastening holes on a 30mm diameter circle, 20mm diameter lip). 
 
@@ -41,8 +44,23 @@ The bearing is held in place with acrylic plates that can be seen surrounding th
 
 _The different bearing fastener plates. Note that the left plate has a smaller diameter hole that makes it act like a stopper for the bearing._
 
-### Turntable housing
 ### Acrylic plate & acrylic ring
+
+### Turntable housing
+The turntable housing is the part that houses the spinning turtable disc, and it's important that you get the housing right. In these plans, the housing is made from 3 layers of MDF: A rim of 10mm MDF that we'll route a rounded outer wedge to for aesthetics and so that our scratch hand does not hurt from us accidentally hitting it, a 6mm MDF bottom plate that's the same circumference as the 10mm rim but that is directly under it, and a 6mm inner piece that fits inside the 10mm rim so that our turntable disc isn't too low.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_mdf_10mm.png)
+
+_The 10mm outer rim for the turntable housing. Black color means that the MDF is cut there, whereas red is only for indicating the center of the disc, as well as showing how deep the rounded edge goes. As you can see, the actual piece is almost completely air and is really flimsy before it's glued to the bottom disc._
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_mdf_lower_piece.png)
+
+_The bottom disc for the turntable housing. Same color coding as for the outer rim. The red ring here shows the inner wall of the outer rim, so you can place it correctly. Notice the four machine screw holes in the disc that attach the turntable housing to the rest of the controller. Also notice the 50mm hole in the middle of the disc, through which we'll take the turntable shaft and bearings, etc._
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/png/turntable%20assembly/turntable_mdf_inner_filler.png)
+
+_The 6mm piece that goes inside the 10mm rim. Note that the holes for the screws are big enough to have the machine screws sinked in them, as seen in the side diagram of the turntable assembly. Also note that the 50mm center hole is also present here. _
+
 ### Building the Turntable Assembly
 
 ## Needed tools
