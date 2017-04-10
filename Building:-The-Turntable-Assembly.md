@@ -61,8 +61,25 @@ _The bottom disc for the turntable housing. Same color coding as for the outer r
 
 _The 6mm piece that goes inside the 10mm rim. Note that the holes for the screws are big enough to have the machine screws sinked in them, as seen in the side diagram of the turntable assembly. Also note that the 50mm center hole is also present here. _
 
+And here's a picture that perhaps explains the design a bit better. It has all of the pieces glued together.
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_inner_filler_piece.jpg)
+_The complete housing before surface treatment._
+
 ### Building the Turntable Assembly
 
 ## Needed tools
 
 ## Needed materials
+
+## Turntable Housing
+First, cut the different pieces needed (10mm rim, 6mm thick bottom plate, 6mm thick inner plate) according to the 
+After you've cut the different parts (10mm thick rim, 6mm thick bottom plate, 6mm thick inner plate) it's time to join them together. When joining the rim and the bottom plate, you'll have to extra careful to get the rim exactly centered on the bottom plate. Otherwise you'll have problems with the turntable disc spinning, and you might have to make the disc a smaller diameter than what you planned, OR you might have to file away some material from the rim, which is quite difficult. After the glue has dried, you should sand the piece to get rid of the inevitable slight misalignments between the rim and the bottom to make it seem like one continuous piece of wood.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_bottom_plate.jpg)
+
+_The rim and the bottom plate glued together. As you can see, the rim is really thin, and can not take a beating without it being glued to the bottom plate._
+
+After joining the bottom plate and the rim, it's time to glue the inner piece to the inside of the turntable. Here it's important to align the holes in both plates with holes. You can still drill/chisel/file them more open after this, but it's better to get things right in the gluing phase.
+
+![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_inner_filler_piece.jpg)
+_The turntable housing with the inner 6mm piece glued on._   
