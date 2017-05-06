@@ -27,10 +27,10 @@ The controller has four different basic parts that on the whole make up the cont
 
 # State of the instructions
 
-Frame: Almost done
+Frame: Done unless otherwise noted
 
 Button Assembly: Very WIP
 
-Turntable Assembly: Very WIP
+Turntable Assembly: Structure introduced, buildable parts illustrated, final assembly missing. 
 
 Electronics: Not started
