@@ -1,10 +1,10 @@
-#Frame introduction
+# Frame introduction
 The frame gives our controller its shape and keeps all the other components in place. The frame's construction also decides where the different parts of the controller are (e.g. are the buttons as far away from the turntable as in the arcade machine), whether the controller can be used for 1P or 2P play, and what size the turntable will be.
 
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_painted.jpg)
 _The frame after painting the first layer of paint. The frame holds the turntable and button assemblies in place._
 
-##The frame's properties and specifications
+## The frame's properties and specifications
 The plans for BMS-ASC make for a controller with the following properties:
 - Turntable's disc's edge is 92 mm away from button 1.
 - Buttons are placed as in their arcade counterpart.
@@ -46,7 +46,7 @@ This is a quick overview on the materials needed for the frame. The materials ar
 
 # Build instructions for the frame parts
 
-##Top plate
+## Top plate
 
 The top plate design is illustrated in the [top plate design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/controller_top_plate.svg). The top plate has two holes, one circular for the turntable assembly, and one shaped like a fat 'I' for the reversable button assembly. In addition to this, the top plate has holes for machine screws.
 
@@ -145,7 +145,7 @@ After you have made these blocks, simply glue them to the correct positions as s
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_gluing_insert_blocks.jpg)
 _Gluing the wooden blocks. The middle blocks have not yet been glued. make sure that the blocks don't wander upwards towards the bottom of the controller when you clamp them._
 
-##Bottom plate
+## Bottom plate
 The bottom plate is simply a piece of MDF that covers the back side of the frame. Therefore, it needs to be smaller than the 528X270mm area we have on the backside. In my [design file](https://github.com/Lipastomies/BMS-ASC/blob/master/plans/frame/bottom_plate.svg), the bottom plate is 524X266mm big, giving it a 2mm clearance to the frame, but you might want to have a bigger clearance depending in your choice of surface treatment. The bottom plate has holes for the screws that hold it in place. These screws screw to the threaded inserts inserted to the wooden blocks, so that removing the bottom plate is possible without damaging the frame. If you are not using a laser cutter for the bottom plate, you can drill the holes to the bottom plate at the same time you are drilling the holes for the threaded inserts. That way the bottom plate fits in the frame perfectly.
 
 After you have finished making the bottom plate, it should fit in the frame and look like this:
@@ -153,7 +153,7 @@ After you have finished making the bottom plate, it should fit in the frame and 
 _The bottom plate should fit in the frame with room to spare, so that it fits after surface treatment and painting._
 If for some reason the bottom plate does not fit in the frame or it is a tight fit, then this is the time when you should file down the bottom plate in the places where the fit is tight.
 
-##Inserting threaded inserts
+## Inserting threaded inserts
 
 After the frame with the top plate and the bottom plate are done, you're pretty much done. All that needs to be done is to drill holes for the threaded inserts and to screw them on. For this part, I strongly recommend you try inserting a threaded insert first on a scrap piece of wood, and after that you do the work on the actual controller.
 
@@ -168,7 +168,7 @@ After you are familiar with the threaded insert installation, it's time to insta
 
 For the top plate, do the same, but this time with M4 threaded inserts. Here, you should make sure that you drill far enough to get the inserts to bite into wood, as I wouldn't trust MDF for keeping them in place.
 
-##Surface Treatment
+## Surface Treatment
 
 After you have finished building the controller frame, you still have to surface treat it and paint it before it is finished. The surface treating serves two functions here: First, it  will create a surface that won't absorb water as notoriously as plain MDF. This step is pretty much obligatory, if you want your controller to survive more than a few months. Second, the surface treatment fills small gaps in your controller's surface, resulting in a more smooth finish. 
 
@@ -184,11 +184,11 @@ _Sanding goes swiftly with a sanding machine, but ins't too bothersome by hand e
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/frame_sanded_2.jpg)
 _The sanded surface should have no defects._
 
-###Priming
+### Priming
 
 After preparing your surface, it's time to prime it. Priming can be done with specially designed MDF primer coats or paints, but those can cost a lot of money. If you're using these, follow the manufacturers directions. Regular wood glue (PVA glue) diluted with water can be used to achieve the same kind of smooth, hard finish. Just dilute the glue in a separate container so that it becomes runny enough, and brush it on your surfaces. A mixture of about 60/40 wood glue/water works just fine for the surfaces. For The exposed end grain, you might want to just rub undiluted wood glue to the grain. After the surface has dried, you can sand it with 300 grit sandpaper. The resulting surface should be hard and smooth, quite different to the porous MDF surface you've been working on. Prepare all MDF surfaces like this. It's important even on the inside of the frame, as otherwise the MDF will just absorb moisture from there.
 
-###Painting
+### Painting
 
 After priming our surface, it's time to paint it to achieve  the final surface. Here there are many different options to use. The two variables here are basically the paint type and the method of paint application. In my experience, the method of application has a higher effect on the paint job than the paint type. Spray paints and airbrushing give the best results, but it can be difficult to find the equipment or the space to use these, as they usually need well ventilated spaces. These methods also use more paint than other methods, making them a bit more expensive. The other methods are applying the paint by either brushing or by using a paint roller. I wouldn't recommend brushing for anything else than places where it's absolutely the only available choice, like for awkward-shaped pieces, like parts of the turntable. Paint rollers give a good finish if a sufficiently fine roller is used, but these generally fall behind airbrushing and spray painting in surface quality.
 
