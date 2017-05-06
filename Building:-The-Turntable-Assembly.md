@@ -104,3 +104,6 @@ After joining the bottom plate and the rim, it's time to glue the inner piece to
 
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_inner_filler_piece.jpg)
 _The turntable housing with the inner 6mm piece glued on._   
+
+
+After you have fully assembled the turntable housing, it's time to surface treat and paint it. Follow the same procedures as in when making the frame, shown [here](https://github.com/Lipastomies/BMS-ASC/wiki/Building:-The-Frame#surface-treatment).
