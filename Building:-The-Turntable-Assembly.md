@@ -90,10 +90,13 @@ _The complete housing before surface treatment._
 
 ### Needed tools
 
+Laser cutter
+Router
+
 ### Needed materials
 
 ### Turntable Housing
-First, cut the different pieces needed (10mm rim, 6mm thick bottom plate, 6mm thick inner plate) according to the 
+First, cut the different pieces needed (10mm rim, 6mm thick bottom plate, 6mm thick inner plate) according to the plans.
 After you've cut the different parts (10mm thick rim, 6mm thick bottom plate, 6mm thick inner plate) it's time to join them together. When joining the rim and the bottom plate, you'll have to extra careful to get the rim exactly centered on the bottom plate. Otherwise you'll have problems with the turntable disc spinning, and you might have to make the disc a smaller diameter than what you planned, OR you might have to file away some material from the rim, which is quite difficult. After the glue has dried, you should sand the piece to get rid of the inevitable slight misalignments between the rim and the bottom to make it seem like one continuous piece of wood.
 
 ![](https://github.com/Lipastomies/BMS-ASC/blob/master/wiki_resources/build_imgs/turntable_mdf_with_bottom_plate.jpg)
